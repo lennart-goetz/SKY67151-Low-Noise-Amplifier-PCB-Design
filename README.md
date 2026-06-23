@@ -20,7 +20,8 @@ If you want to build this yourself, I would recommend the following:
     - 1x 0402 R 9.1k Ohm
     - 1x 0402 R 330 Ohm
     - 1x 0402 R 0 Ohm
-It is important to select Components that are designed for high-frequency operation (low parasitics). Please check the data sheet and make sure the Self-resonant-frequency (SRF) of the Inductors and capacitors is higher than 1,3 GHz
+   
+For the 0402 components I would recommend to order at least twice the amount of pieces. These components are very small and are lost easily during the soldering process. It is important to select Components that are designed for high-frequency operation (low parasitics). Please check the data sheet and make sure the Self-resonant-frequency (SRF) of the Inductors and capacitors is higher than 1,3 GHz
 
 ![schematic for the pcb](/schematic.png)
 
