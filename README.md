@@ -28,3 +28,14 @@ For the 0402 components I would recommend to order at least twice the amount of 
 You can also find the gerber Files for the PCB in this repo:
 
 ![3D view of the PCB](/PCB1.png)
+
+## Assembly and measurements
+![photo of the lna](/lna_photo.jpg)
+
+I measures the S-parameters with a Rodhe & Schwarz ZNLE6. The Gain of the Amplifier varies quite a bit in the lower range (<800MHz). above that, it is quite stable around 24dB. The input and output matching is not outstanding, but I expect good results in the future with it. 
+
+Additionally, I measured the noise figure with a Rodhe & Schwarz FSW Spectrum Analyzer and a calibrated noise source. At 1.4 GHz I measured a noise figure of 0.5dB.
+
+![NF measurement](/NF_measurement.png)
+
+All the measurements results are uploaded as photos in this repo. 
