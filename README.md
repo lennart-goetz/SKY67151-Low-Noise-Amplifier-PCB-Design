@@ -39,3 +39,8 @@ Additionally, I measured the noise figure with a Rodhe & Schwarz FSW Spectrum An
 ![NF measurement](/NF_measurement.png)
 
 All the measurements results are uploaded as photos in this repo. 
+
+![S_11](/S_11.PNG)
+![S_21](/S_21.PNG)
+![S_22](/S_22.PNG)
+
